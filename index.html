@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Resume ของกวินภพ หาญสิงห์ขร">
+    <title>Resume | กวินภพ หาญสิงห์ขร</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --blue: #2878d0;
+            --blue-dark: #15549a;
+            --blue-pale: #eaf4ff;
+            --ink: #20334a;
+            --muted: #718198;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #f3f7fc;
+            color: var(--ink);
+            font-family: "Prompt", sans-serif;
+        }
+
+        .resume-shell {
+            max-width: 1180px;
+        }
+
+        .profile-panel {
+            min-height: calc(100vh - 3rem);
+            border: 0;
+            border-radius: 1.5rem;
+            background: linear-gradient(155deg, #2878d0 0%, #15549a 100%);
+            box-shadow: 0 1rem 3rem rgba(32, 83, 139, .16);
+        }
+
+        .profile-mark {
+            display: grid;
+            width: 116px;
+            height: 116px;
+            place-items: center;
+            border: 5px solid rgba(255, 255, 255, .35);
+            border-radius: 50%;
+            background: rgba(255, 255, 255, .17);
+            color: #fff;
+            font-size: 2rem;
+            font-weight: 600;
+            letter-spacing: .04em;
+        }
+
+        .profile-nav .nav-link {
+            border-radius: .8rem;
+            color: rgba(255, 255, 255, .78);
+            transition: background-color .2s ease, color .2s ease;
+        }
+
+        .profile-nav .nav-link:hover,
+        .profile-nav .nav-link:focus {
+            background: rgba(255, 255, 255, .14);
+            color: #fff;
+        }
+
+        .profile-nav .nav-link::before {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            margin-right: .75rem;
+            border: 1px solid currentColor;
+            border-radius: 50%;
+            content: "";
+            vertical-align: 1px;
+        }
+
+        .contact-line {
+            color: rgba(255, 255, 255, .85);
+            font-size: .9rem;
+            overflow-wrap: anywhere;
+        }
+
+        .content-card {
+            border: 1px solid #e8eef6;
+            border-radius: 1.25rem;
+            background: #fff;
+            box-shadow: 0 .5rem 1.5rem rgba(38, 73, 110, .045);
+        }
+
+        .eyebrow {
+            color: var(--blue);
+            font-size: .78rem;
+            font-weight: 600;
+            letter-spacing: .12em;
+        }
+
+        .section-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 1.4rem;
+        }
+
+        .timeline-item::before {
+            position: absolute;
+            top: .45rem;
+            left: 0;
+            width: 9px;
+            height: 9px;
+            border: 2px solid var(--blue);
+            border-radius: 50%;
+            background: #fff;
+            content: "";
+        }
+
+        .timeline-item::after {
+            position: absolute;
+            top: 1rem;
+            bottom: -.7rem;
+            left: 3px;
+            width: 1px;
+            background: #dce9f7;
+            content: "";
+        }
+
+        .timeline-item:last-child::after {
+            display: none;
+        }
+
+        .skill-pill {
+            border: 1px solid #d8eaff;
+            background: var(--blue-pale);
+            color: var(--blue-dark);
+            font-weight: 400;
+        }
+
+        .project-icon {
+            display: grid;
+            width: 46px;
+            height: 46px;
+            flex: 0 0 46px;
+            place-items: center;
+            border-radius: .9rem;
+            background: var(--blue-pale);
+            color: var(--blue);
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        @media (max-width: 991.98px) {
+            .profile-panel {
+                min-height: auto;
+            }
+
+            .profile-nav {
+                display: flex;
+                flex-direction: row !important;
+                flex-wrap: wrap;
+                gap: .25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="container resume-shell py-4 py-lg-5">
+        <div class="row g-4 align-items-stretch">
+            <aside class="col-lg-4">
+                <div class="profile-panel text-white p-4 p-md-5">
+                    <div class="d-flex flex-column align-items-center text-center">
+                        <div class="profile-mark mb-3" aria-label="อักษรย่อ ก.">กภ</div>
+                        <p class="mb-1 text-white-50">RESUME</p>
+                        <h1 class="h3 fw-semibold mb-1">กวินภพ หาญสิงห์ขร</h1>
+                        <p class="mb-0 text-white-50">นักศึกษา</p>
+                    </div>
+
+                    <hr class="border-white opacity-25 my-4">
+
+                    <section aria-labelledby="personal-title">
+                        <h2 id="personal-title" class="h6 fw-semibold mb-3">ข้อมูลส่วนตัว</h2>
+                        <p class="contact-line mb-2"><span class="text-white-50">รหัสนักศึกษา</span><br>68152110160-6</p>
+                    </section>
+
+                    <hr class="border-white opacity-25 my-4">
+
+                    <nav class="navbar navbar-dark p-0" aria-label="เมนูประวัติ">
+                        <div class="w-100">
+                            <h2 class="h6 fw-semibold mb-3">เมนู</h2>
+                            <ul class="navbar-nav profile-nav flex-column gap-1">
+                                <li class="nav-item"><a class="nav-link px-3 py-2" href="#about">เกี่ยวกับฉัน</a></li>
+                                <li class="nav-item"><a class="nav-link px-3 py-2" href="#education">การศึกษา</a></li>
+                                <li class="nav-item"><a class="nav-link px-3 py-2" href="#skills">ทักษะ</a></li>
+                                <li class="nav-item"><a class="nav-link px-3 py-2" href="#projects">ผลงาน</a></li>
+                            </ul>
+                        </div>
+                    </nav>
+
+                    <p class="small text-white-50 mt-4 mb-0">มุ่งมั่นเรียนรู้และพัฒนาทักษะใหม่อยู่เสมอ</p>
+                </div>
+            </aside>
+
+            <div class="col-lg-8">
+                <section id="about" class="content-card p-4 p-md-5 mb-4">
+                    <p class="eyebrow mb-2">HELLO, I'M</p>
+                    <h2 class="display-6 fw-semibold mb-3">กวินภพ <span class="text-primary">หาญสิงห์ขร</span></h2>
+                    <p class="text-secondary mb-0">
+                        นักศึกษาที่สนใจการสร้างเว็บไซต์และการออกแบบหน้าเว็บให้ใช้งานง่าย
+                        กำลังฝึกฝนการพัฒนาเว็บด้วย HTML และ Bootstrap พร้อมเปิดรับความรู้และประสบการณ์ใหม่ ๆ
+                    </p>
+                </section>
+
+                <section id="education" class="content-card p-4 p-md-5 mb-4">
+                    <p class="eyebrow mb-2">BACKGROUND</p>
+                    <h2 class="section-title mb-4">การศึกษา</h2>
+                    <div class="timeline-item">
+                        <h3 class="h6 fw-semibold mb-1">ระดับอุดมศึกษา</h3>
+                        <p class="text-secondary small mb-1">รหัสนักศึกษา 68152110160-6</p>
+                        <p class="text-secondary small mb-0">กำลังศึกษาและพัฒนาความรู้ด้านเทคโนโลยีและการพัฒนาเว็บไซต์</p>
+                    </div>
+                </section>
+
+                <section id="skills" class="content-card p-4 p-md-5 mb-4">
+                    <p class="eyebrow mb-2">WHAT I CAN DO</p>
+                    <h2 class="section-title mb-3">ทักษะ</h2>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge rounded-pill skill-pill px-3 py-2">HTML</span>
+                        <span class="badge rounded-pill skill-pill px-3 py-2">Bootstrap 5</span>
+                        <span class="badge rounded-pill skill-pill px-3 py-2">Responsive Web Design</span>
+                        <span class="badge rounded-pill skill-pill px-3 py-2">การทำงานเป็นทีม</span>
+                        <span class="badge rounded-pill skill-pill px-3 py-2">พร้อมเรียนรู้สิ่งใหม่</span>
+                    </div>
+                </section>
+
+                <section id="projects" class="content-card p-4 p-md-5">
+                    <p class="eyebrow mb-2">SELECTED WORK</p>
+                    <h2 class="section-title mb-4">ผลงาน</h2>
+                    <div class="d-flex gap-3 align-items-start">
+                        <div class="project-icon" aria-hidden="true">&lt;/&gt;</div>
+                        <div>
+                            <h3 class="h6 fw-semibold mb-1">หน้าเว็บฟอร์มและตารางข้อมูล</h3>
+                            <p class="text-secondary small mb-2">ฝึกสร้างหน้าเว็บด้วย HTML และ Bootstrap 5</p>
+                            <p class="text-secondary small mb-0">
+                                จัดวางเนื้อหาเป็นส่วน ๆ ใช้คอมโพเนนต์พื้นฐาน และปรับหน้าเว็บให้เหมาะกับหน้าจอหลายขนาด
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <footer class="text-center text-secondary small py-4">
+                    © 2026 กวินภพ หาญสิงห์ขร
+                </footer>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
